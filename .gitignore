@@ -1,0 +1,10 @@
+# Input và ví dụ của AoC không được đăng lại
+inputs/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# C++ (khi cần)
+build/
+*.exe
+*.out
